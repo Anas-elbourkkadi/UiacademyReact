@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "category": "Educational Course",
+    "title": "UI/UX Design Path",
+    "description": "An in-depth educational pathway designed to help learners master both User Interface and User Experience design. This course covers design principles, color theory, typography, user research, wireframing, prototyping, usability testing, and real-world projects that simulate professional design workflows.",
+    "icon": "FaPaintBrush",
+    "iconColor": "#4e96ff"
+  },
+  {
+    "id": 2,
+    "category": "Educational Course",
+    "title": "Frontend Development",
+    "description": "A comprehensive frontend development course that teaches how to build fast, responsive, and modern websites. Learners will study HTML, CSS, JavaScript, accessibility best practices, responsive layouts, component-based architecture, and modern frameworks used in real-world applications.",
+    "icon": "FaCode",
+    "iconColor": "#ff7a00"
+  },
+  {
+    "id": 3,
+    "category": "Educational Course",
+    "title": "Mobile App Development",
+    "description": "This learning path focuses on creating high-quality mobile applications from scratch. It covers mobile UI principles, application structure, performance optimization, state management, testing, and deployment using modern mobile development technologies.",
+    "icon": "FaMobileAlt",
+    "iconColor": "#16a34a"
+  },
+  {
+    "id": 4,
+    "category": "Educational Course",
+    "title": "Backend Development",
+    "description": "A complete backend development course introducing server-side programming, RESTful APIs, authentication systems, databases, security concepts, and best practices for building scalable and maintainable backend architectures.",
+    "icon": "FaLaptopCode",
+    "iconColor": "#9333ea"
+  },
+  {
+    "id": 5,
+    "category": "Educational Course",
+    "title": "Database Fundamentals",
+    "description": "This course provides a strong foundation in database concepts including relational databases, NoSQL systems, data modeling, indexing, querying techniques, performance optimization, and efficient data storage strategies.",
+    "icon": "FaDatabase",
+    "iconColor": "#0ea5e9"
+  },
+  {
+    "id": 6,
+    "category": "Educational Course",
+    "title": "Cloud Computing",
+    "description": "Learn how cloud platforms work and how to deploy, manage, and scale applications efficiently. Topics include cloud architecture, hosting models, security fundamentals, DevOps basics, and real-world cloud deployment scenarios.",
+    "icon": "FaCloud",
+    "iconColor": "#38bdf8"
+  },
+  {
+    "id": 7,
+    "category": "Educational Course",
+    "title": "Cyber Security",
+    "description": "A practical introduction to cyber security focusing on protecting systems, networks, and applications. Learners will explore threat analysis, secure coding practices, encryption techniques, vulnerability management, and defense strategies against modern cyber attacks.",
+    "icon": "FaShieldAlt",
+    "iconColor": "#ef4444"
+  },
+  {
+    "id": 8,
+    "category": "Educational Course",
+    "title": "Artificial Intelligence",
+    "description": "This course introduces the fundamentals of artificial intelligence and machine learning. It covers data analysis, algorithms, model training, automation concepts, and real-world AI applications used in modern technology products.",
+    "icon": "FaRobot",
+    "iconColor": "#22c55e"
+  },
+  {
+    "id": 9,
+    "category": "Educational Course",
+    "title": "Graphic Design",
+    "description": "A creative design course that teaches visual communication, branding, layout composition, and digital design tools. Students work on real projects to develop strong artistic, technical, and problem-solving skills.",
+    "icon": "FaPalette",
+    "iconColor": "#f59e0b"
+  },
+  {
+    "id": 10,
+    "category": "Educational Course",
+    "title": "Software Testing",
+    "description": "This course focuses on software testing and quality assurance methodologies. Topics include manual testing, automated testing, test case creation, bug tracking, performance testing, and ensuring software reliability before release.",
+    "icon": "FaBug",
+    "iconColor": "#64748b"
+  }
+]
